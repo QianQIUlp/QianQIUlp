@@ -2,43 +2,44 @@
   <img src="assets/banner.svg" alt="Qiu / 千秋 — Study Room · Workbench · Notes" width="800" />
 </picture>
 
-**CS student · indie developer**
+**Qiu / 千秋 · CS student · indie developer**
 
-I build local-first software with explicit boundaries: tools that keep useful state under the user’s control, expose evidence instead of hiding decisions, and say clearly what they do not solve.
+I’m studying computer science and expect to graduate in 2028. I build developer tools and backend services at [Q Studio](https://qiu.works). Most of my projects start with something I keep having to check by hand.
 
-Currently building **[VeriSilo](https://verisilo.qiu.works)**, a Windows-first, open-source browser environment isolation and privacy-auditing project for Chrome and Edge.
+**Open to paid software engineering internships and remote project work.**  
+[Email me](mailto:qstudio@qiu.works) · [Q Studio](https://qiu.works) · [Qiu’s Room](https://me.qiu.works/en/) · [中文](https://me.qiu.works/)
 
-[Developer profile](https://qiu.works) · [中文](https://qiu.works/zh/) · [Qiu’s Room](https://room.qiu.works/en/) · [Writing](https://qiu.works/#writing) · [Email](mailto:qstudio@qiu.works)
-
-## Current focus
-
-### [VeriSilo](https://verisilo.qiu.works)
-
-Every Silo launches Chrome or Edge with its own managed data directory, keeping cookies, storage, cache, service workers, permissions, and history inside that environment rather than the default browser profile.
-
-VeriSilo is explicit about its limits: it does not claim device impersonation, fraud bypass, TLS or QUIC modification, hardware isolation, or undetectability.
-
-`Pre-release engineering` · `Windows-first` · `Open source` · [Product site](https://verisilo.qiu.works) · [Source](https://github.com/QianQIUlp/VeriSilo)
-
-## Selected work
-
-### [MealCircuit](https://github.com/QianQIUlp/meal-circuit)
-
-A local-first nutrition feedback workbench that connects meal photos, daily state, recent trends, and user corrections into a history that can improve the next decision.
-
-`Available · v0.2.0` · `Local-first` · `Python` · `SQLite`
+## On my workbench
 
 ### [Crewlight](https://github.com/QianQIUlp/Crewlight)
 
-A local-first activity radar for parallel AI coding agents. It brings running, waiting, permission-request, completed, and failed states into read-only desktop, dashboard, companion, and CLI views without storing prompts or transcripts.
+When I have several coding sessions open, which one needs me first? Crewlight brings Claude Code and Codex into one local inbox. Approval requests and errors rise to the top. When an agent finishes a turn, the reply goes to **Ready for review**. I still decide when the work is done.
 
-`Stabilizing · v0.5.0 candidate` · `TypeScript` · `Electron`
+`TypeScript` · `Node.js` · `Electron` · [Windows preview](https://github.com/QianQIUlp/Crewlight/releases/tag/v0.5.0)
 
-### [Docker-Hadoop-Cluster](https://github.com/QianQIUlp/docker-hadoop-cluster)
+### [Harness Guard](https://github.com/QianQIUlp/harness-guard-kubuntu)
 
-A repeatable local Hadoop laboratory that connects environment setup, service inspection, MapReduce, and three-node failure and recovery into a guided learning path.
+I want coding tools to edit a project without giving them the run of my home directory. On my Kubuntu machine, the launcher checks that AppArmor is enforcing the expected policy before it starts Claude Code or Antigravity. I test both sides of that rule with a writable workspace and protected files.
 
-`Teaching · local experimentation` · `Docker Compose` · `Hadoop` · `HDFS` · `YARN`
+`Python` · `Shell` · `AppArmor`
+
+### [VeriSilo](https://github.com/QianQIUlp/VeriSilo)
+
+A local-first browser profile manager. Each Silo keeps its own cookies, storage and history. I’m working on making it easy to compare the profile I configured with what the browser actually used.
+
+`Rust` · `Tauri` · `TypeScript` · [Product site](https://verisilo.qiu.works)
+
+### [Q Studio](https://qiu.works) · Behind the storefront
+
+I extended Dujiao-Next to handle subscription billing. The wallet records amounts in millionths of a currency unit, and SQLite triggers prevent edits to past entries. To catch API changes across repositories, I run the console and usage collector against a pinned build of the store.
+
+`Go` · `SQLite` · `Node.js` · `Contract tests`
+
+## Also on the shelf
+
+- **[HandoffCheck](https://github.com/QianQIUlp/handoffcheck-kiro-2026)** — A small Python tool that checks whether the files promised in an AI task handoff exist and flags the first gap. The examples run offline.
+- **[MealCircuit](https://github.com/QianQIUlp/meal-circuit)** — A local nutrition journal that keeps meal photos, daily notes and corrections together so I can revisit earlier estimates.
+- **[Docker Hadoop Cluster](https://github.com/QianQIUlp/docker-hadoop-cluster)** — A three-node lab for running MapReduce jobs, taking a node offline and watching how the cluster recovers.
 
 ## How I build
 
@@ -52,4 +53,4 @@ A repeatable local Hadoop laboratory that connects environment setup, service in
 
 Qiu’s Room is where I keep writing, guitar, games, relationships, and questions that have not turned into software.
 
-[Enter Qiu’s Room →](https://room.qiu.works/en/)
+[Enter Qiu’s Room →](https://me.qiu.works/en/)

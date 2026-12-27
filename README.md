@@ -4,7 +4,8 @@
 
 **Qiu / 千秋 · CS student, class of 2028 · indie developer**
 
-Most of my projects start with something I keep having to check by hand. I build developer tools and backend services at [Q Studio](https://qiu.works).
+Most of my projects start with something I keep having to check by hand.  
+I build developer tools and backend services at [Q Studio](https://qiu.works).
 
 **Open to paid software engineering internships and remote project work.**  
 [Email me](mailto:qstudio@qiu.works) · [Qiu’s Room](https://me.qiu.works/en/) · [千秋的小屋](https://me.qiu.works/)
